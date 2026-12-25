@@ -1,0 +1,1 @@
+{ "name": "turbopack-hmr-leak", "private": true, "scripts": { "dev": "next dev", "repro": "node repro.mjs" }, "dependencies": { "next": "canary", "react": "latest", "react-dom": "latest", "ws": "^8.18.0" } }
